@@ -79,18 +79,26 @@ img.route-visual {
 }
 
 .feature-image {
-  width: min(100%, 440px);
+  width: min(100%, var(--feature-image-width, 440px));
+  min-width: 0;
   justify-self: center;
 }
 
 .feature-image img {
   display: block;
-  width: auto;
+  width: 100%;
   height: auto;
-  max-width: 100%;
-  max-height: 360px;
+  max-width: none;
   margin: 0 auto;
   border-radius: 28px;
   box-shadow: var(--shadow);
   object-position: center;
+}
+
+.feature-image--truck {
+  --feature-image-width: 376px;
+}
+
+.feature-image--storage {
+  --feature-image-width: 240px;
 }
