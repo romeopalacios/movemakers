@@ -131,7 +131,7 @@ document.addEventListener('DOMContentLoaded',()=>{
       success.style.display='block';
       success.style.background='#eef8f1';
       success.style.color='#25613c';
-      success.textContent=savedToSheet?'Your move request was sent and added to the coordinator queue. A coordinator will contact you after reviewing the details.':'Your move request was sent, but the coordinator queue could not be updated. The team was still notified by email.';
+      success.textContent=savedToSheet?'Your move request was sent and added to the liason queue. A liason will contact you after reviewing the details.':'Your move request was sent, but the liason queue could not be updated. The team was still notified by email.';
       submit.textContent='Request received';
     }catch(error){
       success.style.display='block';

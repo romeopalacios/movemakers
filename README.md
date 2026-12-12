@@ -21,7 +21,7 @@ The main navigation logo is cropped from page 2 of the supplied Move Makers PDF 
 6. Replace placeholder graphics with approved project photography if desired.
 
 ## Form routing suggestion
-Website form → secure webhook/serverless endpoint → CRM/Coda/HubSpot → coordinator review → PandaDoc/Adobe Sign template for the final quote/agreement.
+Website form → secure webhook/serverless endpoint → CRM/Coda/HubSpot → liason review → PandaDoc/Adobe Sign template for the final quote/agreement.
 
 ## Local preview
 Open `index.html` directly, or run a local server such as:
